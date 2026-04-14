@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d6a"/>
+      <stop offset="100%" stop-color="#ff8a65"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="115" fill="url(#g)"/>
+
+  <!--
+    Abstract AI mark: a woven infinity/S-knot
+    Two strands interlocking — symbolizes AI connecting systems.
+    Clean single-weight strokes with round caps.
+  -->
+  <g transform="translate(256,256)" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round">
+    <!-- Strand A: top-left to bottom-right -->
+    <path d="M-80,-100 C-80,-40 -40,0 0,0 C40,0 80,40 80,100"/>
+    <!-- Strand B: top-right to bottom-left (weaves under then over) -->
+    <path d="M80,-100 C80,-40 40,0 0,0 C-40,0 -80,40 -80,100"/>
+
+    <!-- Break the over/under illusion: redraw center of strand A on top -->
+    <path d="M-30,-18 C-10,-6 10,6 30,18" stroke="url(#g)" stroke-width="40"/>
+    <path d="M-30,-18 C-10,-6 10,6 30,18" stroke="#fff" stroke-width="28"/>
+  </g>
+
+  <!-- Terminal nodes -->
+  <g fill="#fff">
+    <circle cx="176" cy="156" r="16"/>
+    <circle cx="336" cy="156" r="16"/>
+    <circle cx="336" cy="356" r="16"/>
+    <circle cx="176" cy="356" r="16"/>
+  </g>
+</svg>

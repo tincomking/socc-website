@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOCC - Enterprise AI Transformation Platform</title>
+    <meta name="description" content="SOCC delivers cloud, on-premise, and hybrid AI solutions for enterprises. Visual agent workflows, universal skills, and MCP tools to transform every business process.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <svg class="logo-icon" width="28" height="28" viewBox="0 0 512 512" fill="none">
+                    <rect width="512" height="512" rx="115" fill="url(#logo-g)"/>
+                    <g transform="translate(256,256)" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round">
+                        <path d="M-80,-100 C-80,-40 -40,0 0,0 C40,0 80,40 80,100"/>
+                        <path d="M80,-100 C80,-40 40,0 0,0 C-40,0 -80,40 -80,100"/>
+                        <path d="M-30,-18 C-10,-6 10,6 30,18" stroke="url(#logo-g)" stroke-width="40"/>
+                        <path d="M-30,-18 C-10,-6 10,6 30,18" stroke="#fff" stroke-width="28"/>
+                    </g>
+                    <circle cx="176" cy="156" r="16" fill="#fff"/><circle cx="336" cy="156" r="16" fill="#fff"/>
+                    <circle cx="336" cy="356" r="16" fill="#fff"/><circle cx="176" cy="356" r="16" fill="#fff"/>
+                    <defs><linearGradient id="logo-g" x1="0" y1="0" x2="512" y2="512"><stop stop-color="#ff4d6a"/><stop offset="1" stop-color="#ff8a65"/></linearGradient></defs>
+                </svg>
+                <span>SOCC</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#" class="nav-link active" data-i18n="nav.home">Home</a>
+                <a href="#solutions" class="nav-link" data-i18n="nav.solutions">Solutions</a>
+                <a href="#platform" class="nav-link" data-i18n="nav.platform">Platform</a>
+                <a href="#usecases" class="nav-link" data-i18n="nav.usecases">Use Cases</a>
+                <a href="#pricing" class="nav-link" data-i18n="nav.pricing">Pricing</a>
+                <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+            </div>
+            <div class="nav-right">
+                <div class="lang-switch" id="lang-switch">
+                    <button class="lang-btn" id="lang-btn">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.2"/><path d="M1.5 8h13M8 1.5c1.8 2 2.8 4 2.8 6.5s-1 4.5-2.8 6.5M8 1.5c-1.8 2-2.8 4-2.8 6.5s1 4.5 2.8 6.5" stroke="currentColor" stroke-width="1.2"/></svg>
+                        <span id="lang-label">EN</span>
+                        <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2.5 4L5 6.5 7.5 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+                    </button>
+                    <div class="lang-dropdown" id="lang-dropdown">
+                        <button data-lang="en" class="active">English</button>
+                        <button data-lang="zh">中文</button>
+                        <button data-lang="ja">日本語</button>
+                        <button data-lang="ko">한국어</button>
+                        <button data-lang="es">Español</button>
+                        <button data-lang="fr">Français</button>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-ghost btn-sm" data-i18n="nav.signin">Sign in</a>
+                <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav.cta">Get Started</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span data-i18n="hero.badge">Enterprise-grade AI platform for every team</span>
+            </div>
+            <h1 class="hero-title" data-i18n="hero.title">Transform your business<br>workflows with <span class="accent-text">AI Agents</span></h1>
+            <p class="hero-desc" data-i18n="hero.desc">Cloud, on-premise, and hybrid deployment. Visual drag-and-drop workflow builder, universal agent skills, and MCP tool ecosystem — bring AI to every department.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary btn-lg" data-i18n="hero.cta1">Get Started</a>
+                <a href="#platform" class="btn btn-ghost btn-lg">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 6.5l4 2.5-4 2.5V6.5z" fill="currentColor"/></svg>
+                    <span data-i18n="hero.cta2">How it works</span>
+                </a>
+            </div>
+
+            <!-- Hero Stats -->
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hs-val">500+</span>
+                    <span class="hs-label" data-i18n="hero.s1">Enterprise clients</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hs-val">99.2%</span>
+                    <span class="hs-label" data-i18n="hero.s2">Deployment success</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hs-val">10K+</span>
+                    <span class="hs-label" data-i18n="hero.s3">Agents running</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== LOGOS / TRUST ========== -->
+    <section class="trust-strip">
+        <div class="container">
+            <p data-i18n="trust.label">Trusted by forward-thinking enterprises</p>
+            <div class="trust-logos">
+                <span>Fortune 500</span>
+                <span>FinTech</span>
+                <span>Healthcare</span>
+                <span>Manufacturing</span>
+                <span>Retail</span>
+                <span>Government</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOLUTIONS ========== -->
+    <section class="section" id="solutions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="solutions.tag">Deployment</span>
+                <h2 class="section-title" data-i18n="solutions.title">Three deployment models,<br><span class="accent-text">one unified platform</span></h2>
+                <p class="section-desc" data-i18n="solutions.desc">Choose the architecture that fits your data security requirements and scale.</p>
+            </div>
+            <div class="cards-3">
+                <div class="card">
+                    <div class="card-icon ci-cloud">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 19c-2.8 0-5-2.2-5-5a5 5 0 018-4A7 7 0 0123 14c0 2.8-2.2 5-5 5H6z" stroke="currentColor" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3 data-i18n="solutions.c1.title">Cloud AI</h3>
+                    <p data-i18n="solutions.c1.desc">Access GPT-4o, Claude, Gemini, and more. Pay-as-you-go, multi-model routing, 99.9% SLA. Get started in minutes.</p>
+                    <ul class="card-list">
+                        <li data-i18n="solutions.c1.f1">Multi-model smart routing</li>
+                        <li data-i18n="solutions.c1.f2">Real-time token monitoring</li>
+                        <li data-i18n="solutions.c1.f3">Auto failover</li>
+                    </ul>
+                    <span class="card-cta" data-i18n="solutions.c1.cta">Best for fast deployment &rarr;</span>
+                </div>
+                <div class="card card-featured">
+                    <div class="card-badge" data-i18n="solutions.recommended">Recommended</div>
+                    <div class="card-icon ci-server">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="7.5" r="1" fill="currentColor"/><circle cx="7" cy="16.5" r="1" fill="currentColor"/></svg>
+                    </div>
+                    <h3 data-i18n="solutions.c2.title">On-Premise</h3>
+                    <p data-i18n="solutions.c2.desc">Full deployment within your network. Zero data leakage, air-gapped capable, compliance-ready for finance, healthcare, and government.</p>
+                    <ul class="card-list">
+                        <li data-i18n="solutions.c2.f1">Zero data exposure</li>
+                        <li data-i18n="solutions.c2.f2">Offline-capable</li>
+                        <li data-i18n="solutions.c2.f3">Regulatory compliant</li>
+                    </ul>
+                    <span class="card-cta" data-i18n="solutions.c2.cta">Best for data security &rarr;</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon ci-hybrid">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="8" cy="8" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M11.5 11.5l1 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3 data-i18n="solutions.c3.title">Hybrid Cloud</h3>
+                    <p data-i18n="solutions.c3.desc">Sensitive data stays local. De-identified data leverages cloud AI for deep analysis. The best of both worlds.</p>
+                    <ul class="card-list">
+                        <li data-i18n="solutions.c3.f1">Smart data masking</li>
+                        <li data-i18n="solutions.c3.f2">Cross-cloud orchestration</li>
+                        <li data-i18n="solutions.c3.f3">Full audit trail</li>
+                    </ul>
+                    <span class="card-cta" data-i18n="solutions.c3.cta">Best balanced approach &rarr;</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PLATFORM ========== -->
+    <section class="section section-alt" id="platform">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="platform.tag">Platform</span>
+                <h2 class="section-title" data-i18n="platform.title">Everything you need to<br><span class="accent-text">build AI workflows</span></h2>
+                <p class="section-desc" data-i18n="platform.desc">Drag-and-drop workflow builder. No code required.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feat-card">
+                    <div class="feat-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="4" r="2.5" stroke="currentColor" stroke-width="1.3"/><circle cx="4" cy="14" r="2.5" stroke="currentColor" stroke-width="1.3"/><circle cx="16" cy="14" r="2.5" stroke="currentColor" stroke-width="1.3"/><path d="M10 6.5v3.5m0 0l-4.5 2m4.5-2l4.5 2" stroke="currentColor" stroke-width="1.3"/></svg></div>
+                    <h4 data-i18n="platform.f1.title">Universal Agents</h4>
+                    <p data-i18n="platform.f1.desc">Pre-built agents for Finance, HR, Marketing, Support. Customize or train your own.</p>
+                </div>
+                <div class="feat-card">
+                    <div class="feat-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.3"/><rect x="12" y="2" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.3"/><rect x="2" y="12" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.3"/><rect x="12" y="12" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.3"/><path d="M8 5h4m-4 10h4M5 8v4m10-4v4" stroke="currentColor" stroke-width="1.3"/></svg></div>
+                    <h4 data-i18n="platform.f2.title">Visual Workflow Builder</h4>
+                    <p data-i18n="platform.f2.desc">Drag-and-drop canvas. Business users design complex AI workflows without code.</p>
+                </div>
+                <div class="feat-card">
+                    <div class="feat-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2v4m0 8v4M2 10h4m8 0h4m-2.3-5.7l-2.8 2.8m-5.8 5.8l-2.8 2.8m0-11.4l2.8 2.8m5.8 5.8l2.8 2.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></div>
+                    <h4 data-i18n="platform.f3.title">Skill & MCP Market</h4>
+                    <p data-i18n="platform.f3.desc">Connect to ERP, CRM, OA systems via pre-built skills and MCP tools. One-click integration.</p>
+                </div>
+                <div class="feat-card">
+                    <div class="feat-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l6 3v5c0 4-2.7 7.5-6 8.5-3.3-1-6-4.5-6-8.5V5l6-3z" stroke="currentColor" stroke-width="1.3"/><path d="M7.5 10l2 2 3.5-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h4 data-i18n="platform.f4.title">Data Security Center</h4>
+                    <p data-i18n="platform.f4.desc">End-to-end encryption, smart masking, RBAC, and full audit logs for compliance.</p>
+                </div>
+                <div class="feat-card">
+                    <div class="feat-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="6" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.3"/><path d="M6 6V4a4 4 0 018 0v2" stroke="currentColor" stroke-width="1.3"/><circle cx="10" cy="12" r="1.5" fill="currentColor"/></svg></div>
+                    <h4 data-i18n="platform.f5.title">Model Router</h4>
+                    <p data-i18n="platform.f5.desc">Intelligent routing across cloud and local models. Automatic fallback and cost optimization.</p>
+                </div>
+                <div class="feat-card">
+                    <div class="feat-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 15l3-4 3 2 4-5 4 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="2" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.3"/></svg></div>
+                    <h4 data-i18n="platform.f6.title">Analytics & Monitoring</h4>
+                    <p data-i18n="platform.f6.desc">Real-time dashboards, token usage, latency tracking, and agent performance insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== USE CASES ========== -->
+    <section class="section" id="usecases">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="cases.tag">Use Cases</span>
+                <h2 class="section-title" data-i18n="cases.title">AI-powered workflows for<br><span class="accent-text">every department</span></h2>
+            </div>
+            <div class="cases-grid">
+                <div class="case-item">
+                    <div class="case-metric">80%</div>
+                    <h4 data-i18n="cases.c1.title">Finance</h4>
+                    <p data-i18n="cases.c1.desc">Invoice recognition, auto-booking, expense approval, tax filing. 80% efficiency gain.</p>
+                </div>
+                <div class="case-item">
+                    <div class="case-metric">60%</div>
+                    <h4 data-i18n="cases.c2.title">Human Resources</h4>
+                    <p data-i18n="cases.c2.desc">Resume screening, interview scheduling, onboarding automation. 60% cost reduction.</p>
+                </div>
+                <div class="case-item">
+                    <div class="case-metric">50%</div>
+                    <h4 data-i18n="cases.c3.title">Marketing</h4>
+                    <p data-i18n="cases.c3.desc">Content generation, customer profiling, targeted campaigns. 50% lower acquisition cost.</p>
+                </div>
+                <div class="case-item">
+                    <div class="case-metric">24/7</div>
+                    <h4 data-i18n="cases.c4.title">Customer Support</h4>
+                    <p data-i18n="cases.c4.desc">Round-the-clock service, multilingual, smart escalation. 35% higher satisfaction.</p>
+                </div>
+                <div class="case-item">
+                    <div class="case-metric">90%</div>
+                    <h4 data-i18n="cases.c5.title">Compliance</h4>
+                    <p data-i18n="cases.c5.desc">Contract review, risk alerts, regulatory tracking. 90% risk coverage.</p>
+                </div>
+                <div class="case-item">
+                    <div class="case-metric">3x</div>
+                    <h4 data-i18n="cases.c6.title">Data Analytics</h4>
+                    <p data-i18n="cases.c6.desc">Natural language queries, smart reports, trend prediction. 3x faster decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRICING ========== -->
+    <section class="section section-alt" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="pricing.tag">Pricing</span>
+                <h2 class="section-title" data-i18n="pricing.title">Simple, transparent pricing</h2>
+                <p class="section-desc" data-i18n="pricing.desc">Start free, scale as you grow.</p>
+            </div>
+            <div class="cards-3">
+                <div class="card">
+                    <h3 data-i18n="pricing.p1.name">Starter</h3>
+                    <div class="price"><span class="price-val" data-i18n="pricing.p1.price">Free</span></div>
+                    <p class="price-desc" data-i18n="pricing.p1.desc">For teams exploring AI workflows.</p>
+                    <ul class="card-list">
+                        <li data-i18n="pricing.p1.f1">3 Agents</li>
+                        <li data-i18n="pricing.p1.f2">Cloud models only</li>
+                        <li data-i18n="pricing.p1.f3">Community support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-ghost btn-full" data-i18n="pricing.p1.cta">Start Free</a>
+                </div>
+                <div class="card card-featured">
+                    <div class="card-badge" data-i18n="pricing.popular">Most Popular</div>
+                    <h3 data-i18n="pricing.p2.name">Professional</h3>
+                    <div class="price"><span class="price-currency">$</span><span class="price-val">299</span><span class="price-period" data-i18n="pricing.p2.period">/month</span></div>
+                    <p class="price-desc" data-i18n="pricing.p2.desc">For growing businesses.</p>
+                    <ul class="card-list">
+                        <li data-i18n="pricing.p2.f1">Unlimited Agents</li>
+                        <li data-i18n="pricing.p2.f2">Hybrid deployment</li>
+                        <li data-i18n="pricing.p2.f3">Priority support</li>
+                        <li data-i18n="pricing.p2.f4">Custom skills</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full" data-i18n="pricing.p2.cta">Get Started</a>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="pricing.p3.name">Enterprise</h3>
+                    <div class="price"><span class="price-val" data-i18n="pricing.p3.price">Custom</span></div>
+                    <p class="price-desc" data-i18n="pricing.p3.desc">For large-scale deployments.</p>
+                    <ul class="card-list">
+                        <li data-i18n="pricing.p3.f1">On-premise deployment</li>
+                        <li data-i18n="pricing.p3.f2">Dedicated support</li>
+                        <li data-i18n="pricing.p3.f3">SLA guarantee</li>
+                        <li data-i18n="pricing.p3.f4">Custom integration</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-ghost btn-full" data-i18n="pricing.p3.cta">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-banner">
+                <h2 data-i18n="cta.title">Ready to transform your business with AI?</h2>
+                <p data-i18n="cta.desc">Our team will design a tailored AI solution for your enterprise.</p>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn btn-white btn-lg" data-i18n="cta.btn1">Book a Demo</a>
+                    <a href="mailto:admin@socc.tech" class="btn btn-outline-white btn-lg">admin@socc.tech</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="contact.tag">Contact</span>
+                <h2 class="section-title" data-i18n="contact.title">Get in touch</h2>
+                <p class="section-desc" data-i18n="contact.desc">Leave your details and our AI solution experts will reach out within 24 hours.</p>
+            </div>
+            <div class="contact-layout">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-i18n="contact.name">Name *</label>
+                            <input type="text" name="name" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="contact.company">Company *</label>
+                            <input type="text" name="company" required placeholder="Company name">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-i18n="contact.email">Email *</label>
+                            <input type="email" name="email" required placeholder="you@company.com">
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="contact.interest">Interest</label>
+                            <select name="interest">
+                                <option value="" data-i18n="contact.select">Select...</option>
+                                <option value="cloud" data-i18n="contact.opt1">Cloud AI</option>
+                                <option value="premise" data-i18n="contact.opt2">On-Premise</option>
+                                <option value="hybrid" data-i18n="contact.opt3">Hybrid Cloud</option>
+                                <option value="custom" data-i18n="contact.opt4">Custom Solution</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="contact.message">Message</label>
+                        <textarea name="message" rows="4" placeholder="Describe your use case..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full" data-i18n="contact.submit">Submit Inquiry</button>
+                </form>
+                <div class="contact-cards">
+                    <div class="info-card">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 6l8 5 8-5M4 15h12a2 2 0 002-2V7a2 2 0 00-2-2H4a2 2 0 00-2 2v6a2 2 0 002 2z" stroke="currentColor" stroke-width="1.3"/></svg>
+                        <div>
+                            <strong data-i18n="contact.business">Business</strong>
+                            <a href="mailto:admin@socc.tech">admin@socc.tech</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M13 17v-1.5a3 3 0 00-3-3H6a3 3 0 00-3 3V17m5-8a3 3 0 100-6 3 3 0 000 6zm10 8v-1.5a3 3 0 00-2.25-2.9M12 3.1a3 3 0 010 5.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                        <div>
+                            <strong data-i18n="contact.team">Team</strong>
+                            <span>javan@socc.tech</span>
+                            <span>cui@socc.tech</span>
+                            <span>adam@socc.tech</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M17 8c0 5.5-7 10-7 10S3 13.5 3 8a7 7 0 1114 0z" stroke="currentColor" stroke-width="1.3"/><circle cx="10" cy="8" r="2" stroke="currentColor" stroke-width="1.3"/></svg>
+                        <div>
+                            <strong data-i18n="contact.coverage">Coverage</strong>
+                            <span data-i18n="contact.global">Global remote & local deployment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <svg class="logo-icon" width="24" height="24" viewBox="0 0 512 512" fill="none">
+                            <rect width="512" height="512" rx="115" fill="url(#fg)"/>
+                            <g transform="translate(256,256)" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round">
+                                <path d="M-80,-100 C-80,-40 -40,0 0,0 C40,0 80,40 80,100"/>
+                                <path d="M80,-100 C80,-40 40,0 0,0 C-40,0 -80,40 -80,100"/>
+                                <path d="M-30,-18 C-10,-6 10,6 30,18" stroke="url(#fg)" stroke-width="40"/>
+                                <path d="M-30,-18 C-10,-6 10,6 30,18" stroke="#fff" stroke-width="28"/>
+                            </g>
+                            <circle cx="176" cy="156" r="16" fill="#fff"/><circle cx="336" cy="156" r="16" fill="#fff"/>
+                            <circle cx="336" cy="356" r="16" fill="#fff"/><circle cx="176" cy="356" r="16" fill="#fff"/>
+                            <defs><linearGradient id="fg" x1="0" y1="0" x2="512" y2="512"><stop stop-color="#ff4d6a"/><stop offset="1" stop-color="#ff8a65"/></linearGradient></defs>
+                        </svg>
+                        <span>SOCC</span>
+                    </div>
+                    <p>Enterprise AI Transformation Platform</p>
+                </div>
+                <div class="footer-cols">
+                    <div class="footer-col">
+                        <h6 data-i18n="footer.solutions">Solutions</h6>
+                        <a href="#solutions" data-i18n="footer.cloud">Cloud AI</a>
+                        <a href="#solutions" data-i18n="footer.premise">On-Premise</a>
+                        <a href="#solutions" data-i18n="footer.hybrid">Hybrid Cloud</a>
+                    </div>
+                    <div class="footer-col">
+                        <h6 data-i18n="footer.platform">Platform</h6>
+                        <a href="#platform" data-i18n="footer.agents">Agent Services</a>
+                        <a href="#platform" data-i18n="footer.workflow">Workflow Builder</a>
+                        <a href="#platform" data-i18n="footer.market">Skill Market</a>
+                    </div>
+                    <div class="footer-col">
+                        <h6 data-i18n="footer.company">Company</h6>
+                        <a href="mailto:admin@socc.tech" data-i18n="footer.contactus">Contact</a>
+                        <a href="#pricing" data-i18n="footer.pricing">Pricing</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 SOCC Technology. All rights reserved.</span>
+                <div class="footer-legal">
+                    <a href="#" data-i18n="footer.privacy">Privacy</a>
+                    <a href="#" data-i18n="footer.terms">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
